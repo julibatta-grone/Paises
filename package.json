@@ -1,0 +1,16 @@
+{
+  "name": "paises",
+  "version": "1.0.0",
+  "description": "ABM de países y provincias con arquitectura de tres capas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node datos/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
